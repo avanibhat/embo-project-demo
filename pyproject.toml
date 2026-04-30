@@ -1,0 +1,29 @@
+[project]
+name = "embo-profile"
+version = "0.1.0"
+description = "Characterize the scientific expertise of EMBO membership candidates."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dask>=2026.1.1",
+    "ipykernel>=7.0.1",
+    "jupyterlab>=4.4.10",
+    "kaleido>=1.2.0",
+    "matplotlib>=3.10.8",
+    "nbformat>=5.10.4",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "plotly>=6.3.1",
+    "psycopg2-binary>=2.9.11",
+    "pyalex>=0.18",
+    "pyarrow>=23.0.0",
+    "python-dotenv>=1.2.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.1.1",
+    "tqdm>=4.67.1",
+    "umap-learn>=0.5.9.post2",
+    "vecalex",
+]
+
+[tool.uv.sources]
+vecalex = { git = "https://github.com/source-data/vecalex.git" }
