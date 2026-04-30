@@ -1,0 +1,4 @@
+# Tell GitHub Linguist these are generated output files, not source code
+figures_journal/*.html linguist-generated=true
+data/**/*.html linguist-generated=true
+data/**/*.png linguist-generated=true
